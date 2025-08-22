@@ -4,7 +4,8 @@ import time
 
 import cv2
 import torch
-
+import sys
+sys.path.append("/mnt/quedoulin/github_code/nanodet") 
 from nanodet.data.batch_process import stack_batch_img
 from nanodet.data.collate import naive_collate
 from nanodet.data.transform import Pipeline

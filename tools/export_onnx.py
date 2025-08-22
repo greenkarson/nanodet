@@ -18,7 +18,8 @@ import os
 import onnx
 import onnxsim
 import torch
-
+import sys
+sys.path.append("/mnt/quedoulin/github_code/nanodet") 
 from nanodet.model.arch import build_model
 from nanodet.util import Logger, cfg, load_config, load_model_weight
 
